@@ -1,0 +1,1147 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jéssica Pepe Advocacia | Law Firm in Downtown Rio de Janeiro</title>
+    <meta name="description" content="Jéssica Pepe Advocacia - legal services delivered with care, clarity and professionalism. Av. Pres. Antônio Carlos, Downtown Rio de Janeiro - RJ. Available via WhatsApp.">
+    <meta name="keywords" content="Jéssica Pepe Advocacia, lawyer Downtown Rio de Janeiro, law firm Rio de Janeiro, law office RJ">
+    <meta name="author" content="Jéssica Pepe Advocacia">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1a1215">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233d2b2f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 3v18'/><path d='M5 7l-2 3 4 1'/><path d='M19 7l2 3-4 1'/><path d='M5 17l-2-3 4-1'/><path d='M19 17l2-3-4-1'/><path d='M3 4h2'/><path d='M19 4h2'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #1a1215;
+            --bg-alt: #231a1e;
+            --ink: #f0e8ea;
+            --ink-soft: #b8a8ac;
+            --line: #3d2b32;
+            --accent: #c4788a;
+            --accent-deep: #a8556a;
+            --accent-soft: rgba(196, 120, 138, 0.12);
+            --white: #fff;
+            --wa: #25d366;
+            --font-display: 'Cormorant Garamond', serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--bg);
+            color: var(--ink);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img { max-width: 100%; display: block; }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ---------- NAV ---------- */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 100;
+            background: rgba(247, 245, 241, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+            transition: box-shadow 0.3s ease;
+        }
+
+        .nav.scrolled { box-shadow: 0 6px 30px rgba(36, 32, 33, 0.06); }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .brand {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            color: var(--ink);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .brand-mark {
+            width: 34px;
+            height: 34px;
+            border: 1.5px solid var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            font-size: 0.86rem;
+            font-weight: 500;
+            color: var(--ink-soft);
+            text-decoration: none;
+            transition: color 0.25s ease;
+            letter-spacing: 0.01em;
+        }
+
+        .nav-links a:hover { color: var(--accent); }
+
+        .nav-cta {
+            background: var(--accent);
+            color: #fff !important;
+            padding: 10px 20px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.84rem !important;
+            transition: background 0.25s ease, transform 0.25s ease !important;
+        }
+
+        .nav-cta:hover { background: var(--accent-deep); transform: translateY(-1px); }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .nav-toggle svg { width: 24px; height: 24px; stroke: var(--ink); }
+
+        .nav-mobile {
+            display: none;
+            position: fixed;
+            top: 72px;
+            left: 0;
+            width: 100%;
+            background: var(--bg);
+            border-bottom: 1px solid var(--line);
+            padding: 16px 24px 24px;
+            flex-direction: column;
+            gap: 4px;
+            z-index: 99;
+        }
+
+        .nav-mobile.open { display: flex; }
+
+        .nav-mobile a {
+            padding: 12px 0;
+            text-decoration: none;
+            color: var(--ink);
+            font-weight: 500;
+            font-size: 0.95rem;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .nav-mobile a:last-child { border-bottom: none; }
+
+        .nav-mobile .nav-cta-mobile {
+            margin-top: 12px;
+            text-align: center;
+            background: var(--accent);
+            color: #fff;
+            border-radius: 40px;
+            border-bottom: none;
+        }
+
+        /* ---------- HERO ---------- */
+        .hero {
+            padding: 180px 0 100px;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(ellipse 60% 50% at 85% 10%, rgba(138, 74, 85, 0.06), transparent 70%),
+                radial-gradient(ellipse 50% 40% at 10% 80%, rgba(138, 74, 85, 0.04), transparent 70%),
+                var(--bg);
+        }
+
+        .hero-inner {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 24px;
+        }
+
+        .eyebrow::before {
+            content: '';
+            width: 34px;
+            height: 1px;
+            background: var(--accent);
+        }
+
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.6rem, 5vw, 4rem);
+            font-weight: 600;
+            line-height: 1.12;
+            letter-spacing: -0.01em;
+            margin-bottom: 24px;
+        }
+
+        .hero h1 em {
+            font-style: italic;
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 1.05rem;
+            color: var(--ink-soft);
+            max-width: 520px;
+            margin-bottom: 40px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 30px;
+            border-radius: 40px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.25s ease;
+            border: 1px solid transparent;
+            cursor: pointer;
+        }
+
+        .btn-wa {
+            background: var(--wa);
+            color: #fff;
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.25);
+        }
+
+        .btn-wa:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(37, 211, 102, 0.35); }
+
+        .btn-wa svg { width: 18px; height: 18px; }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--ink);
+            border-color: var(--line);
+        }
+
+        .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+        .hero-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 36px;
+            box-shadow: 0 20px 60px rgba(36, 32, 33, 0.07);
+            position: relative;
+        }
+
+        .hero-card::after {
+            content: '';
+            position: absolute;
+            inset: -8px;
+            border-radius: 24px;
+            border: 1px solid var(--line);
+            opacity: 0.5;
+            pointer-events: none;
+        }
+
+        .hero-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .hero-card .card-role {
+            font-size: 0.8rem;
+            color: var(--accent);
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .hero-card .rating {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 0;
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+            margin-bottom: 20px;
+        }
+
+        .hero-card .stars {
+            color: #d9a03c;
+            font-size: 1.05rem;
+            letter-spacing: 2px;
+        }
+
+        .hero-card .rating-num {
+            font-weight: 700;
+            font-size: 1.05rem;
+        }
+
+        .hero-card .rating-label {
+            font-size: 0.82rem;
+            color: var(--ink-soft);
+        }
+
+        .hero-card .hours-line {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            font-size: 0.88rem;
+            color: var(--ink-soft);
+        }
+
+        .hero-card .hours-line svg {
+            width: 18px;
+            height: 18px;
+            stroke: var(--accent);
+            flex-shrink: 0;
+            margin-top: 3px;
+        }
+
+        /* ---------- SEÇÕES ---------- */
+        section { padding: 96px 0; }
+
+        .section-head {
+            max-width: 640px;
+            margin-bottom: 56px;
+        }
+
+        .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+
+        .section-head.center .eyebrow::before { display: none; }
+
+        .section-head h2 {
+            font-family: var(--font-display);
+            font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+            font-weight: 600;
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+        }
+
+        .section-head p {
+            color: var(--ink-soft);
+            font-size: 1rem;
+            margin-top: 14px;
+        }
+
+        .section-alt { background: var(--bg-alt); }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+
+        /* ---------- SOBRE ---------- */
+        .sobre-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 64px;
+            align-items: start;
+        }
+
+        .sobre-visual {
+            position: sticky;
+            top: 110px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            background: var(--accent-deep);
+            color: #fff;
+            min-height: 380px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 36px;
+            background-image:
+                radial-gradient(ellipse 70% 50% at 20% 0%, rgba(255, 255, 255, 0.12), transparent 60%),
+                radial-gradient(ellipse 60% 40% at 90% 100%, rgba(255, 255, 255, 0.08), transparent 60%),
+                linear-gradient(150deg, #7d434e, #5d3039);
+        }
+
+        .sobre-visual .mark {
+            width: 64px;
+            height: 64px;
+            border: 1.5px solid rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 24px;
+        }
+
+        .sobre-visual h3 {
+            font-family: var(--font-display);
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .sobre-visual p {
+            font-size: 0.9rem;
+            opacity: 0.85;
+        }
+
+        .sobre-text p {
+            color: var(--ink-soft);
+            font-size: 1rem;
+            margin-bottom: 18px;
+        }
+
+        .sobre-text strong { color: var(--ink); font-weight: 600; }
+
+        /* ---------- ÁREAS ---------- */
+        .areas-box {
+            border: 1px dashed var(--line);
+            border-radius: 20px;
+            padding: 48px;
+            text-align: center;
+            background: var(--white);
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        .areas-box svg {
+            width: 40px;
+            height: 40px;
+            stroke: var(--accent);
+            margin: 0 auto 20px;
+        }
+
+        .areas-box h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .areas-box p {
+            color: var(--ink-soft);
+            max-width: 460px;
+            margin: 0 auto 26px;
+        }
+
+        /* ---------- DIFERENCIAIS ---------- */
+        .diffs-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .diff-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            padding: 34px 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .diff-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 44px rgba(36, 32, 33, 0.08);
+        }
+
+        .diff-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: var(--accent-soft);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .diff-icon svg { width: 24px; height: 24px; stroke: var(--accent); }
+
+        .diff-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .diff-card p {
+            font-size: 0.9rem;
+            color: var(--ink-soft);
+        }
+
+        /* ---------- PROVA SOCIAL ---------- */
+        .social-summary {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            padding: 26px 32px;
+            max-width: 480px;
+            margin-bottom: 48px;
+        }
+
+        .social-badge {
+            width: 74px;
+            height: 74px;
+            border-radius: 50%;
+            background: var(--accent);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .social-badge strong { font-size: 1.5rem; line-height: 1; font-weight: 700; }
+        .social-badge span { font-size: 0.62rem; opacity: 0.9; margin-top: 3px; }
+
+        .social-summary .stars { color: #d9a03c; font-size: 1.2rem; letter-spacing: 3px; }
+        .social-summary p { font-size: 0.9rem; color: var(--ink-soft); margin-top: 4px; }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .review-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .review-card .stars { color: #d9a03c; font-size: 0.95rem; letter-spacing: 2px; }
+
+        .review-card blockquote {
+            font-size: 0.92rem;
+            color: var(--ink-soft);
+            line-height: 1.7;
+            font-style: italic;
+            flex: 1;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .review-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--accent-soft);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+
+        .review-author strong { font-size: 0.9rem; font-weight: 600; }
+
+        /* ---------- LOCALIZAÇÃO ---------- */
+        .loc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .loc-info h3 {
+            font-family: var(--font-display);
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .loc-row {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+            margin-bottom: 18px;
+        }
+
+        .loc-row svg { width: 20px; height: 20px; stroke: var(--accent); flex-shrink: 0; margin-top: 3px; }
+
+        .loc-row strong { display: block; font-weight: 600; font-size: 0.95rem; }
+
+        .loc-row span { color: var(--ink-soft); font-size: 0.9rem; }
+
+        .loc-actions { margin-top: 28px; }
+
+        .map-frame {
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            box-shadow: 0 20px 60px rgba(36, 32, 33, 0.08);
+            position: relative;
+            background: var(--white);
+        }
+
+        .map-frame iframe {
+            width: 100%;
+            height: 380px;
+            border: 0;
+            display: block;
+            filter: saturate(0.9);
+        }
+
+        /* ---------- CONTATO ---------- */
+        .contact-box {
+            background: var(--accent-deep);
+            background-image:
+                radial-gradient(ellipse 70% 60% at 85% 0%, rgba(255, 255, 255, 0.1), transparent 60%),
+                radial-gradient(ellipse 50% 50% at 10% 100%, rgba(255, 255, 255, 0.06), transparent 60%);
+            color: #fff;
+            border-radius: 26px;
+            padding: 72px 48px;
+            text-align: center;
+        }
+
+        .contact-box h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .contact-box > p {
+            max-width: 480px;
+            margin: 0 auto 36px;
+            opacity: 0.85;
+            font-size: 1rem;
+        }
+
+        .contact-actions {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .btn-white {
+            background: #fff;
+            color: var(--accent-deep);
+        }
+
+        .btn-white:hover { transform: translateY(-2px); }
+
+        .contact-meta {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+            border-top: 1px solid rgba(255, 255, 255, 0.18);
+            padding-top: 36px;
+            font-size: 0.9rem;
+        }
+
+        .contact-meta div { display: flex; gap: 10px; align-items: flex-start; text-align: left; }
+
+        .contact-meta svg { width: 18px; height: 18px; stroke: rgba(255, 255, 255, 0.75); flex-shrink: 0; margin-top: 3px; }
+
+        /* ---------- FOOTER ---------- */
+        .footer {
+            border-top: 1px solid var(--line);
+            padding: 56px 0 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 48px;
+            margin-bottom: 44px;
+        }
+
+        .footer-brand .brand { margin-bottom: 14px; }
+
+        .footer-brand p {
+            font-size: 0.88rem;
+            color: var(--ink-soft);
+            max-width: 320px;
+        }
+
+        .footer h5 {
+            font-size: 0.72rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: var(--ink-soft);
+            margin-bottom: 16px;
+        }
+
+        .footer-links {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px 24px;
+        }
+
+        .footer-links a {
+            color: var(--ink);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.25s ease;
+        }
+
+        .footer-links a:hover { color: var(--accent); }
+
+        .footer-contact p {
+            font-size: 0.9rem;
+            color: var(--ink-soft);
+            margin-bottom: 8px;
+            display: flex;
+            gap: 8px;
+            align-items: flex-start;
+        }
+
+        .footer-contact svg { width: 16px; height: 16px; stroke: var(--accent); flex-shrink: 0; margin-top: 4px; }
+
+        .footer-bottom {
+            border-top: 1px solid var(--line);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+            font-size: 0.8rem;
+            color: var(--ink-soft);
+        }
+
+        .footer-bottom .google-note { opacity: 0.8; }
+
+        /* ---------- WHATSAPP FLOAT ---------- */
+        .wa-float {
+            position: fixed;
+            bottom: 26px;
+            right: 26px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--wa);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 200;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            transition: transform 0.25s ease;
+        }
+
+        .wa-float:hover { transform: scale(1.08); }
+
+        .wa-float svg { width: 30px; height: 30px; fill: #fff; }
+
+        .wa-float::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            border: 2px solid var(--wa);
+            animation: wa-pulse 2s infinite;
+        }
+
+        @keyframes wa-pulse {
+            0% { transform: scale(1); opacity: 1; }
+            100% { transform: scale(1.7); opacity: 0; }
+        }
+
+        /* ---------- RESPONSIVO ---------- */
+        @media (max-width: 900px) {
+            .hero-inner, .sobre-grid, .loc-grid, .footer-grid { grid-template-columns: 1fr; }
+            .sobre-visual { position: static; min-height: 300px; }
+            .diffs-grid, .reviews-grid { grid-template-columns: 1fr; }
+            .hero { padding: 140px 0 72px; }
+            .nav-links { display: none; }
+            .nav-toggle { display: block; }
+            .hero-card::after { inset: -6px; }
+        }
+
+        @media (max-width: 600px) {
+            section { padding: 72px 0; }
+            .contact-box { padding: 48px 24px; }
+            .contact-meta { flex-direction: column; gap: 20px; align-items: center; }
+            .footer-links { grid-template-columns: 1fr; }
+            .footer-bottom { justify-content: center; text-align: center; }
+            .hero-actions .btn { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <header class="nav" id="nav">
+        <div class="container nav-inner">
+            <a href="#inicio" class="brand">
+                <span class="brand-mark">JP</span>
+                Jéssica Pepe Advocacia
+            </a>
+            <nav class="nav-links">
+                <a href="#sobre">About</a>
+                <a href="#diferenciais">Differentials</a>
+                <a href="#avaliacoes">Reviews</a>
+                <a href="#localizacao">Location</a>
+                <a href="#contato">Contact</a>
+                <a href="https://wa.me/5521988937064?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Dra.%20J%C3%A9ssica" class="nav-cta" target="_blank" rel="noopener">WhatsApp</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+        </div>
+    </header>
+
+    <div class="nav-mobile" id="navMobile">
+        <a href="#sobre">About</a>
+        <a href="#diferenciais">Differentials</a>
+        <a href="#avaliacoes">Reviews</a>
+        <a href="#localizacao">Location</a>
+        <a href="#contato">Contact</a>
+        <a href="https://wa.me/5521988937064?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Dra.%20J%C3%A9ssica" class="nav-cta-mobile" target="_blank" rel="noopener">Chat on WhatsApp</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="container hero-inner">
+            <div class="hero-content">
+                
+                <h1>Legal assistance with <em>care, clarity</em> and professionalism.</h1>
+                <p>A law firm that listens to your questions with care and handles every situation with transparency and dedication. Close, direct and straightforward service.</p>
+                <div class="hero-actions">
+                    <a href="https://wa.me/5521988937064?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Dra.%20J%C3%A9ssica" class="btn btn-wa" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+                        Chat on WhatsApp
+                    </a>
+                    <a href="#sobre" class="btn btn-outline">Get to know the firm</a>
+                </div>
+            </div>
+            <div class="hero-card">
+                <h3>Jéssica Pepe</h3>
+                <div class="card-role">Law Firm</div>
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-num">5,0</span>
+                    <span class="rating-label">on Google · 11 reviews</span>
+                </div>
+                <div class="hours-line">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <span>Open from 09:00 · Monday to Sunday, by appointment.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section-alt">
+        <div class="container">
+            <div class="section-head">
+                
+                <h2>A service built to make <em>you feel confident</em></h2>
+                <p>The Jéssica Pepe Advocacia firm operates in Downtown Rio de Janeiro, led by Dra. Jéssica Pepe, with a vision of women-led entrepreneurship and close-knit client care.</p>
+            </div>
+            <div class="sobre-grid">
+                <div class="sobre-visual reveal">
+                    <div class="mark">JP</div>
+                    <h3>Jéssica Pepe Advocacia</h3>
+                    <p>Law firm · Downtown Rio de Janeiro</p>
+                </div>
+                <div class="sobre-text reveal reveal-delay-1">
+                    <p><strong>Jéssica Pepe Advocacia</strong> is a law firm located on <strong>Av. Pres. Antônio Carlos, Downtown Rio de Janeiro</strong>, founded by entrepreneurial women with the mission of turning legal services into a close, human and transparent experience.</p>
+                    <p>The firm believes that clients should understand every stage of their case. That is why every question is handled with care and every explanation is given in a clear, accessible way, free of unnecessary legal jargon.</p>
+                    <p>Service is delivered with <strong>professional commitment and dedication</strong>, from the first contact to the follow-up of each situation — always respecting the time and needs of those who reach out to the firm.</p>
+                    <p>To learn about the practice areas and understand how the firm can help with your case, simply get in touch via WhatsApp.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÁREAS -->
+    <section id="areas">
+        <div class="container">
+            <div class="section-head center">
+                
+                <h2>How we can <em>help</em> you</h2>
+            </div>
+            <div class="areas-box reveal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"></path><path d="M5 7l-2 3 4 1"></path><path d="M19 7l2 3-4 1"></path><path d="M5 17l-2-3 4-1"></path><path d="M19 17l2-3-4-1"></path><path d="M3 4h2"></path><path d="M19 4h2"></path></svg>
+                <h3>Service tailored to your case</h3>
+                <p>Get in touch to learn about the practice areas and understand how we can help with your case.</p>
+                <a href="https://wa.me/5521988937064?text=Ol%C3%A1%2C%20gostaria%20de%20conhecer%20as%20%C3%A1reas%20de%20atua%C3%A7%C3%A3o" class="btn btn-wa" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+                    Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section id="diferenciais" class="section-alt">
+        <div class="container">
+            <div class="section-head">
+                
+                <h2>What you can expect from <em>our service</em></h2>
+            </div>
+            <div class="diffs-grid">
+                <div class="diff-card reveal">
+                    <div class="diff-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"></path></svg></div>
+                    <h3>Attentive service</h3>
+                    <p>Anyone who reaches out to the firm is received with dedicated care, from the first contact through the follow-up of every stage.</p>
+                </div>
+                <div class="diff-card reveal reveal-delay-1">
+                    <div class="diff-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3zM7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"></path></svg></div>
+                    <h3>Clear explanations</h3>
+                    <p>Every question is answered with dedication, in accessible language, so you understand exactly what is happening.</p>
+                </div>
+                <div class="diff-card reveal reveal-delay-2">
+                    <div class="diff-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></div>
+                    <h3>Professional commitment</h3>
+                    <p>Serious and dedicated handling of every case, with competence and responsibility at all stages of service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROVA SOCIAL -->
+    <section id="avaliacoes">
+        <div class="container">
+            <div class="section-head">
+                
+                <h2>What our <em>clients say</em></h2>
+            </div>
+            <div class="social-summary reveal">
+                <div class="social-badge">
+                    <strong>5,0</strong>
+                    <span>stars</span>
+                </div>
+                <div>
+                    <span class="stars">★★★★★</span>
+                    <p>11 reviews on Google</p>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card reveal">
+                    <span class="stars">★★★★★</span>
+                    <blockquote>"Great professional, I recommend her!"</blockquote>
+                    <div class="review-author">
+                        <div class="review-avatar">D</div>
+                        <strong>Dion Lenon Reis</strong>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-delay-1">
+                    <span class="stars">★★★★★</span>
+                    <blockquote>"Excellent professional! An extremely committed, attentive and competent lawyer. She always provided flawless service, clarifying all my doubts with great dedication and professionalism. I recommend her without hesitation!"</blockquote>
+                    <div class="review-author">
+                        <div class="review-avatar">L</div>
+                        <strong>Luana Chagas</strong>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-delay-2">
+                    <span class="stars">★★★★★</span>
+                    <blockquote>"I had a great experience with Dr. Jessica. I had a consultation with her before hiring her services and I left already certain I would go with her, and I could not have made a better choice! Knowing that my rights are being defended by an outstanding professional is priceless!"</blockquote>
+                    <div class="review-author">
+                        <div class="review-avatar">M</div>
+                        <strong>Magaly Pereira</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section id="localizacao" class="section-alt">
+        <div class="container">
+            <div class="loc-grid">
+                <div class="loc-info reveal">
+                    
+                    <h3>In the heart of <em>Downtown Rio</em></h3>
+                    <div class="loc-row">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <div>
+                            <strong>Address</strong>
+                            <span>Av. Pres. Antônio Carlos · Centro, Rio de Janeiro - RJ, 20020-010</span>
+                        </div>
+                    </div>
+                    <div class="loc-row">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"></path><path d="M5 7l-2 3 4 1"></path><path d="M19 7l2 3-4 1"></path><path d="M5 17l-2-3 4-1"></path><path d="M19 17l2-3-4-1"></path></svg>
+                        <div>
+                            <strong>Google Plus Code</strong>
+                            <span>3RRG+VR Centro, Rio de Janeiro - RJ</span>
+                        </div>
+                    </div>
+                    <div class="loc-row">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        <div>
+                            <strong>Hours</strong>
+                            <span>Closed at the moment · opens Monday at 09:00</span>
+                        </div>
+                    </div>
+                    <div class="loc-actions">
+                        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Pres.+Ant%C3%B4nio+Carlos,+Centro,+Rio+de+Janeiro+-+RJ,+20020-010" class="btn btn-outline" target="_blank" rel="noopener">Get directions</a>
+                    </div>
+                </div>
+                <div class="map-frame reveal reveal-delay-1">
+                    <iframe title="Map - Jéssica Pepe Advocacia" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.+Pres.+Ant%C3%B4nio+Carlos,+Centro,+Rio+de+Janeiro+-+RJ,+20020-010&amp;output=embed"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+        <div class="container">
+            <div class="contact-box reveal">
+                <h2>Let's talk?</h2>
+                <p>Get in touch to learn about the firm and ask your questions. Close, direct and no-obligation service.</p>
+                <div class="contact-actions">
+                    <a href="https://wa.me/5521988937064?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Dra.%20J%C3%A9ssica" class="btn btn-wa" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+                        Chat on WhatsApp
+                    </a>
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Pres.+Ant%C3%B4nio+Carlos,+Centro,+Rio+de+Janeiro+-+RJ,+20020-010" class="btn btn-white" target="_blank" rel="noopener">Get directions</a>
+                </div>
+                <div class="contact-meta">
+                    <div>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        <span>Open from 09:00</span>
+                    </div>
+                    <div>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span>Av. Pres. Antônio Carlos · Centro, RJ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="brand">
+                        <span class="brand-mark">JP</span>
+                        Jéssica Pepe Advocacia
+                    </div>
+                    <p>Law firm in Downtown Rio de Janeiro, with close, clear and professional service.</p>
+                </div>
+                <div>
+                    <h5>Navigation</h5>
+                    <div class="footer-links">
+                        <a href="#inicio">Home</a>
+                        <a href="#sobre">About</a>
+                        <a href="#diferenciais">Differentials</a>
+                        <a href="#avaliacoes">Reviews</a>
+                        <a href="#localizacao">Location</a>
+                        <a href="#contato">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span id="year"></span> Jéssica Pepe Advocacia. All rights reserved.</p>
+                <p class="google-note">Rated 5,0 · 11 reviews on Google</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLUTUANTE -->
+    <a href="https://wa.me/5521988937064?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Dra.%20J%C3%A9ssica" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+    </a>
+
+    <script>
+        // Ano no rodapé
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Nav com sombra ao rolar
+        const nav = document.getElementById('nav');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 10);
+        }, { passive: true });
+
+        // Menu mobile
+        const navToggle = document.getElementById('navToggle');
+        const navMobile = document.getElementById('navMobile');
+        navToggle.addEventListener('click', () => {
+            navMobile.classList.toggle('open');
+        });
+        navMobile.querySelectorAll('a').forEach(a => {
+            a.addEventListener('click', () => navMobile.classList.remove('open'));
+        });
+
+        // Reveal ao scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+
+
+</body></html>
